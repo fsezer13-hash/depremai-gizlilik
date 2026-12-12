@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deprem-AI Gizlilik Politikası</title>
+<style>
+/* VOICE: resmî ve sakin bir hukuki metin — iyi dizilmiş bir bildirge
+   IDEA: basılı bir kurum bildirgesi; madde başlıkları kendi sonucunu söyler
+   PICTURE: yok; tek özet kutusu (veri toplamıyoruz) ilk ekranda
+   COLOUR and TYPE: beyaz zemin, mürekkep siyahı, tek vurgu deprem kırmızısı; Literata başlık + Inter metin
+   LAYOUT: tek sütun, 68 karakter satır, iki dil bölümü, üstte dil bağlantıları */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15181d,#e8ebef);--mut:light-dark(#5a6270,#9aa3b1);--cizgi:light-dark(#e3e6eb,#2a2f37);--vurgu:light-dark(#c8302a,#ff6a5f);--kutu:light-dark(#f6f7f9,#1a1d22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+.sayfa{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 64px}
+h1{font:600 clamp(30px,5vw,42px)/1.08 Literata,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h2{font:600 24px/1.2 Literata,Georgia,serif;margin:44px 0 6px;padding-top:28px;border-top:1px solid var(--cizgi)}
+h3{font-size:17px;margin:26px 0 4px}
+p,li{margin:8px 0;max-width:68ch}ul{padding-inline-start:1.2em}
+.mut{color:var(--mut);font-size:14px}
+.ozet{background:var(--kutu);border-left:4px solid var(--vurgu);padding:16px 18px;border-radius:6px;margin:22px 0}
+.ozet b{display:block;font-size:18px;margin-bottom:4px}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 0}
+a{color:var(--vurgu);text-underline-offset:3px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+td,th{border-bottom:1px solid var(--cizgi);padding:8px 6px;text-align:start;vertical-align:top}
+th{font-weight:600}
+@media(max-width:600px){table{font-size:13px}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Literata:opsz,wght@7..72,600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="sayfa">
+  <h1>Deprem-AI Gizlilik Politikası</h1>
+  <div class="mut">Yürürlük tarihi: 28 Kasım 2026 · Uygulama: Deprem-AI (Android, paket adı tr.deprem.ai)</div>
+  <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+  <section id="tr">
+    <div class="ozet"><b>Kısaca: Deprem-AI senin hakkında hiçbir kişisel veri toplamaz, saklamaz ve kimseyle paylaşmaz.</b>
+    Konumun ve ayarların yalnızca telefonunda kalır. Hesap, reklam ve takip yoktur.</div>
+
+    <h2>1. Topladığımız veriler</h2>
+    <p>Uygulama hiçbir kişisel veriyi geliştiriciye ya da üçüncü bir tarafa göndermez. Bir sunucumuz, kullanıcı hesabı sistemimiz veya analiz aracımız yoktur.</p>
+
+    <h2>2. Konum yalnızca telefonda kullanılır</h2>
+    <p>Konum izni isteğe bağlıdır. İzin verirsen uygulama, <b>yalnızca açıkken</b> telefonun yaklaşık konumunu okur. Bu konum şunlar için kullanılır:</p>
+    <ul>
+      <li>“Benim bölgem” kartını göstermek,</li>
+      <li>depremlerin sana uzaklığını hesaplamak,</li>
+      <li>yakınındaki depremler için bildirim kuralını uygulamak.</li>
+    </ul>
+    <p>Son bilinen konum yalnızca telefonun içinde saklanır ve <b>hiçbir zaman telefondan dışarı gönderilmez</b>. Uygulama arka planda konum takibi yapmaz. Konum izni vermeden ilini elle seçebilir ya da konumu tamamen kapalı tutabilirsin.</p>
+
+    <h2>3. İnternet bağlantısı neden kullanılır</h2>
+    <p>Uygulama internete yalnızca deprem verisini ve harita görüntülerini indirmek için bağlanır. Bu isteklerde senin konumun ya da kişisel bilgin yer almaz; yalnızca seçtiğin ülkenin coğrafi sınırları ve tarih aralığı gönderilir. Bağlanılan hizmetler:</p>
+    <table>
+      <tr><th>Hizmet</th><th>Amaç</th></tr>
+      <tr><td>AFAD Deprem Dairesi (deprem.afad.gov.tr)</td><td>Türkiye deprem verisi</td></tr>
+      <tr><td>USGS (earthquake.usgs.gov)</td><td>Dünya deprem kataloğu</td></tr>
+      <tr><td>EMSC (seismicportal.eu)</td><td>Avrupa ve Akdeniz deprem verisi</td></tr>
+      <tr><td>Esri (services.arcgisonline.com)</td><td>Harita görüntüleri</td></tr>
+      <tr><td>unpkg.com</td><td>Harita kütüphanesi (Leaflet)</td></tr>
+    </table>
+    <p>Bu hizmetler, her internet isteğinde olduğu gibi telefonunun IP adresini teknik olarak görebilir. Bu kayıtlar o hizmetlerin kendi gizlilik politikalarına tabidir.</p>
+
+    <h2>4. Telefonda saklanan bilgiler</h2>
+    <p>Uygulama şunları yalnızca telefonunun içinde saklar: indirilen deprem kayıtları, yapay zekâ modelleri, tahmin karnesi, ayarların (ülke, dil, bildirim eşikleri) ve seçtiysen son bilinen konumun. Bu bilgileri istediğin an <b>Ayarlar → Veri → Tüm verileri sil</b> ile ya da uygulamayı kaldırarak silebilirsin.</p>
+
+    <h2>5. Bildirimler</h2>
+    <p>Bildirimler telefonda, uygulamanın kendisi tarafından oluşturulur. Bildirim için herhangi bir sunucu ya da bildirim hizmeti kullanılmaz.</p>
+
+    <h2>6. Çocukların gizliliği</h2>
+    <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve kimseden kişisel veri toplamaz.</p>
+
+    <h2>7. Değişiklikler ve iletişim</h2>
+    <p>Bu politika değişirse yeni hali bu sayfada, güncel yürürlük tarihiyle yayınlanır. Gizlilikle ilgili soruların için Google Play mağaza sayfasındaki geliştirici e-posta adresinden bize ulaşabilirsin.</p>
+    <p class="mut">Not: Deprem-AI olasılıksal bilgi verir; kesin deprem tahmini yapmaz ve resmi bir uyarı sistemi değildir.</p>
+  </section>
+
+  <section id="en">
+    <h2 style="border-top:3px solid var(--ink)">Privacy Policy (English)</h2>
+    <div class="ozet"><b>In short: Deprem-AI does not collect, store or share any personal data about you.</b>
+    Your location and settings stay only on your phone. There are no accounts, ads or tracking.</div>
+
+    <h3>1. Data we collect</h3>
+    <p>The app sends no personal data to the developer or to any third party. We have no servers, no user accounts and no analytics.</p>
+
+    <h3>2. Location is used only on your phone</h3>
+    <p>Location permission is optional. If you grant it, the app reads your phone's approximate location <b>only while the app is open</b>, to show the “My area” card, calculate distances to earthquakes and apply the nearby-earthquake notification rule. The last known location is stored only on your phone and is <b>never sent off the device</b>. The app does not track location in the background. You can instead choose a province manually or keep location off.</p>
+
+    <h3>3. Why the app uses the internet</h3>
+    <p>The app connects to the internet only to download earthquake data and map images from AFAD, USGS, EMSC, Esri and unpkg.com (map library). These requests contain no location or personal information; only the selected country's geographic bounds and a date range are sent. As with any internet request, these services can technically see your device's IP address, under their own privacy policies.</p>
+
+    <h3>4. Data stored on your phone</h3>
+    <p>Downloaded earthquake records, AI models, the forecast scorecard, your settings and, if chosen, your last known location are stored only on your phone. You can delete them at any time via <b>Settings → Data → Delete all data</b> or by uninstalling the app.</p>
+
+    <h3>5. Notifications</h3>
+    <p>Notifications are created on the phone by the app itself; no notification server is used.</p>
+
+    <h3>6. Children's privacy</h3>
+    <p>The app is not directed at children under 13 and collects no personal data from anyone.</p>
+
+    <h3>7. Changes and contact</h3>
+    <p>If this policy changes, the new version will be published on this page with an updated effective date. For privacy questions, contact us at the developer email address shown on the Google Play store listing.</p>
+    <p class="mut">Deprem-AI provides probabilistic information; it does not make exact earthquake predictions and is not an official warning system.</p>
+  </section>
+</div>
+</body>
+</html>
