@@ -55,13 +55,12 @@ th{font-weight:600}
     <p>Son bilinen konum yalnızca telefonun içinde saklanır; <b>tam konumun telefondan dışarı gönderilmez</b>. Yakın deprem bildirimi açıksa yalnızca içinde bulunduğun yaklaşık 200 km'lik kare bölge Google Firebase'e iletilir (madde 6). Uygulama arka planda konum takibi yapmaz. Konum izni vermeden ilini elle seçebilir ya da konumu tamamen kapalı tutabilirsin.</p>
 
     <h2>3. İnternet bağlantısı neden kullanılır</h2>
-    <p>Reklamlar (madde 4) ve anlık bildirimler (madde 6) dışında uygulama internete yalnızca deprem verisini ve harita görüntülerini indirmek için bağlanır. Bu isteklerde senin konumun ya da kişisel bilgin yer almaz; yalnızca seçtiğin ülkenin coğrafi sınırları ve tarih aralığı gönderilir. Bağlanılan hizmetler:</p>
+    <p>Reklamlar (madde 4) ve anlık bildirimler (madde 6) dışında uygulama internete yalnızca deprem verisini indirmek için bağlanır. Harita uygulamanın içindedir, internetten indirilmez. Bu isteklerde senin konumun ya da kişisel bilgin yer almaz; yalnızca seçtiğin ülkenin coğrafi sınırları ve tarih aralığı gönderilir. Bağlanılan hizmetler:</p>
     <table>
       <tr><th>Hizmet</th><th>Amaç</th></tr>
       <tr><td>AFAD Deprem Dairesi (deprem.afad.gov.tr)</td><td>Türkiye deprem verisi</td></tr>
       <tr><td>USGS (earthquake.usgs.gov)</td><td>Dünya deprem kataloğu</td></tr>
       <tr><td>EMSC (seismicportal.eu)</td><td>Avrupa ve Akdeniz deprem verisi</td></tr>
-      <tr><td>Esri (services.arcgisonline.com)</td><td>Harita görüntüleri</td></tr>
     </table>
     <p>Bu hizmetler, her internet isteğinde olduğu gibi telefonunun IP adresini teknik olarak görebilir. Bu kayıtlar o hizmetlerin kendi gizlilik politikalarına tabidir.</p>
 
@@ -98,7 +97,7 @@ th{font-weight:600}
     <p>Location permission is optional. If you grant it, the app reads your phone's approximate location <b>only while the app is open</b>, to show the “My area” card, calculate distances to earthquakes and apply the nearby-earthquake notification rule. The last known location is stored only on your phone and your exact location is <b>never sent off the device</b>. If nearby alerts are on, only the roughly 200 km square you are in is shared with Google Firebase (section 6). The app does not track location in the background. You can instead choose a province manually or keep location off.</p>
 
     <h3>3. Why the app uses the internet</h3>
-    <p>Apart from ads (section 4) and instant alerts (section 6), the app connects to the internet only to download earthquake data and map images from AFAD, USGS, EMSC and Esri. These requests contain no location or personal information; only the selected country's geographic bounds and a date range are sent. As with any internet request, these services can technically see your device's IP address, under their own privacy policies.</p>
+    <p>Apart from ads (section 4) and instant alerts (section 6), the app connects to the internet only to download earthquake data from AFAD, USGS and EMSC. The map is built into the app and is not downloaded. These requests contain no location or personal information; only the selected country's geographic bounds and a date range are sent. As with any internet request, these services can technically see your device's IP address, under their own privacy policies.</p>
 
     <h3>4. Ads (Google AdMob)</h3>
     <p>A banner ad provided by Google AdMob is shown at the bottom of the app. To show and measure ads and prevent fraud, the Google Mobile Ads SDK may collect and send to Google: your device's <b>advertising ID</b>, approximate location derived from your IP address (country/city level), device and app information, ad interactions and technical diagnostics. Location obtained through the app's location permission is not given to the ad service.</p>
