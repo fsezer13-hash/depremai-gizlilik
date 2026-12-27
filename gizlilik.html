@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Deprem-AI Gizlilik Politikası</title>
 <style>
 /* VOICE: resmî ve sakin bir hukuki metin — iyi dizilmiş bir bildirge
@@ -13,10 +15,10 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15181d,#e8ebef);--mut:light-dark(#5a6270,#9aa3b1);--cizgi:light-dark(#e3e6eb,#2a2f37);--vurgu:light-dark(#c8302a,#ff6a5f);--kutu:light-dark(#f6f7f9,#1a1d22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
 .sayfa{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 64px}
-h1{font:600 clamp(30px,5vw,42px)/1.08 Literata,Georgia,serif;margin:0 0 10px;text-wrap:balance}
-h2{font:600 24px/1.2 Literata,Georgia,serif;margin:44px 0 6px;padding-top:28px;border-top:1px solid var(--cizgi)}
+h1{font:600 clamp(30px,5vw,42px)/1.08 Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h2{font:600 24px/1.2 Georgia,serif;margin:44px 0 6px;padding-top:28px;border-top:1px solid var(--cizgi)}
 h3{font-size:17px;margin:26px 0 4px}
 p,li{margin:8px 0;max-width:68ch}ul{padding-inline-start:1.2em}
 .mut{color:var(--mut);font-size:14px}
@@ -29,13 +31,12 @@ td,th{border-bottom:1px solid var(--cizgi);padding:8px 6px;text-align:start;vert
 th{font-weight:600}
 @media(max-width:600px){table{font-size:13px}}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Literata:opsz,wght@7..72,600&display=swap" rel="stylesheet">
 </head>
 <body>
 <div class="sayfa">
   <h1>Deprem-AI Gizlilik Politikası</h1>
-  <div class="mut">Yürürlük tarihi: 24 Aralık 2026 (sürüm 2.7) · Uygulama: Deprem-AI (Android, paket adı tr.deprem.ai)</div>
-  <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+  <div class="mut">Yürürlük tarihi: 28 Aralık 2026 (sürüm 2.8) · Uygulama: Deprem-AI (Android, paket adı tr.deprem.ai)</div>
+  <nav><a href="#tr">Türkçe</a><a href="#en">English</a><a href="kosullar.html">Kullanım Koşulları</a><a href="kosullar.html#kvkk">KVKK Aydınlatma Metni</a></nav>
 
   <section id="tr">
     <div class="ozet"><b>Kısaca: Tam konumun telefonunda kalır, hesap yoktur ve kim olduğunu bilmeyiz.</b>
@@ -61,21 +62,21 @@ th{font-weight:600}
       <tr><td>USGS (earthquake.usgs.gov)</td><td>Dünya deprem kataloğu</td></tr>
       <tr><td>EMSC (seismicportal.eu)</td><td>Avrupa ve Akdeniz deprem verisi</td></tr>
       <tr><td>Esri (services.arcgisonline.com)</td><td>Harita görüntüleri</td></tr>
-      <tr><td>unpkg.com</td><td>Harita kütüphanesi (Leaflet)</td></tr>
     </table>
     <p>Bu hizmetler, her internet isteğinde olduğu gibi telefonunun IP adresini teknik olarak görebilir. Bu kayıtlar o hizmetlerin kendi gizlilik politikalarına tabidir.</p>
 
     <h2>4. Reklamlar (Google AdMob)</h2>
     <p>Uygulamanın en altında Google AdMob tarafından sağlanan bir banner reklam gösterilir. Reklamları göstermek, ölçmek ve kötüye kullanımı önlemek için Google Mobile Ads SDK'sı şunları toplayıp Google'a gönderebilir: cihazının <b>reklam kimliği</b>, IP adresinden çıkarılan yaklaşık konum (ülke/şehir düzeyi), cihaz ve uygulama bilgileri, reklam etkileşimleri ve teknik tanılama verileri. Uygulamanın konum izniyle alınan konumun reklam hizmetine verilmez.</p>
+    <p><b>İlgi alanına göre (kişiselleştirilmiş) reklam yalnızca sen açarsan gösterilir.</b> Bu seçenek kapalı gelir; açmasan da uygulamanın tamamını kullanırsın. Tercihini <b>Ayarlar → Reklamlar</b> bölümünden istediğin zaman değiştirebilirsin. Kapalıyken de reklam görünür; Google, reklamı çok sık göstermemek, ölçmek ve kötüye kullanımı önlemek için tanımlayıcı kullanabilir.</p>
     <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlar gösterilmeden önce Google'ın izin penceresiyle onayın istenir; tercihini <b>Ayarlar → Hakkında → Gizlilik → Reklam gizlilik ayarları</b> bölümünden istediğin zaman değiştirebilirsin. Reklam kimliğini telefonunun <b>Ayarlar → Gizlilik → Reklamlar</b> bölümünden sıfırlayabilir veya silebilirsin.</p>
     <p>Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">policies.google.com/technologies/partner-sites</a> · Google Gizlilik Politikası: <a href="https://policies.google.com/privacy?hl=tr">policies.google.com/privacy</a></p>
 
     <h2>5. Telefonda saklanan bilgiler</h2>
-    <p>Uygulama şunları yalnızca telefonunun içinde saklar: indirilen deprem kayıtları, yapay zekâ modelleri, tahmin karnesi, ayarların (ülke, dil, bildirim eşikleri) ve seçtiysen son bilinen konumun. Bu bilgileri istediğin an <b>Ayarlar → Veri → Tüm verileri sil</b> ile ya da uygulamayı kaldırarak silebilirsin.</p>
+    <p>Uygulama şunları yalnızca telefonunun içinde saklar: indirilen deprem kayıtları, yapay zekâ modelleri, tahmin karnesi, ayarların (ülke, dil, bildirim eşikleri) ve seçtiysen son bilinen konumun. Bu bilgileri istediğin an <b>Ayarlar → Veri → Tüm verileri sil</b> ile ya da uygulamayı kaldırarak silebilirsin. Uygulama verileri telefonun bulut yedeğine eklenmez.</p>
 
     <h2>6. Bildirimler</h2>
     <p>Deprem bildirimini hızlı ulaştırmak için <b>Google Firebase Cloud Messaging</b> kullanılır. Firebase, uygulamanın telefonundaki kurulumuna rastgele bir kimlik verir. Uygulama bu kimlikle ayarlarına uyan konulara abone olur: seçtiğin ülke, bildirim eşiğin ve konum seçip yakın deprem bildirimini açtıysan çevrendeki yaklaşık 200 km'lik kareler. Bu bilgiler Google tarafından bildirimi iletmek için işlenir; adın, telefon numaran veya tam konumun gönderilmez.</p>
-    <p><b>Ayarlar → Arka planda kontrol et</b> seçeneğini kapatırsan abonelikler kaldırılır; yalnızca <b>Yakınımdaki depremler</b>'i kapatırsan bölge bilgisi kaldırılır. Uygulamayı kaldırınca kimlik geçersiz olur. Uygulama ayrıca yedek olarak telefonda kendisi de belirli aralıklarla deprem kontrolü yapar. Firebase'in veri işlemesi: <a href="https://firebase.google.com/support/privacy?hl=tr">firebase.google.com/support/privacy</a></p>
+    <p><b>Ayarlar → Arka planda kontrol et</b> seçeneğini kapatırsan abonelikler kaldırılır; yalnızca <b>Yakınımdaki depremler</b>'i kapatırsan bölge bilgisi kaldırılır. Uygulamayı kaldırınca kimlik geçersiz olur. Kullanım koşullarını kabul etmeden bildirim kimliği oluşturulmaz ve reklam gösterilmez. Uygulama ayrıca yedek olarak telefonda kendisi de belirli aralıklarla deprem kontrolü yapar. Firebase'in veri işlemesi: <a href="https://firebase.google.com/support/privacy?hl=tr">firebase.google.com/support/privacy</a></p>
 
     <h2>7. Çocukların gizliliği</h2>
     <p>Uygulama 18 yaş altındaki kullanıcılara yönelik değildir.</p>
@@ -97,19 +98,20 @@ th{font-weight:600}
     <p>Location permission is optional. If you grant it, the app reads your phone's approximate location <b>only while the app is open</b>, to show the “My area” card, calculate distances to earthquakes and apply the nearby-earthquake notification rule. The last known location is stored only on your phone and your exact location is <b>never sent off the device</b>. If nearby alerts are on, only the roughly 200 km square you are in is shared with Google Firebase (section 6). The app does not track location in the background. You can instead choose a province manually or keep location off.</p>
 
     <h3>3. Why the app uses the internet</h3>
-    <p>Apart from ads (section 4) and instant alerts (section 6), the app connects to the internet only to download earthquake data and map images from AFAD, USGS, EMSC, Esri and unpkg.com (map library). These requests contain no location or personal information; only the selected country's geographic bounds and a date range are sent. As with any internet request, these services can technically see your device's IP address, under their own privacy policies.</p>
+    <p>Apart from ads (section 4) and instant alerts (section 6), the app connects to the internet only to download earthquake data and map images from AFAD, USGS, EMSC and Esri. These requests contain no location or personal information; only the selected country's geographic bounds and a date range are sent. As with any internet request, these services can technically see your device's IP address, under their own privacy policies.</p>
 
     <h3>4. Ads (Google AdMob)</h3>
     <p>A banner ad provided by Google AdMob is shown at the bottom of the app. To show and measure ads and prevent fraud, the Google Mobile Ads SDK may collect and send to Google: your device's <b>advertising ID</b>, approximate location derived from your IP address (country/city level), device and app information, ad interactions and technical diagnostics. Location obtained through the app's location permission is not given to the ad service.</p>
+    <p><b>Interest-based (personalised) ads are shown only if you turn them on.</b> The option is off by default and you can use the whole app without it; change it any time under <b>Settings → Ads</b>. When it is off, ads still appear and Google may use identifiers to limit repetition, measure ads and prevent abuse.</p>
     <p>In the European Economic Area, the UK and Switzerland you are asked for consent through Google's consent form before ads are shown; you can change your choice any time under <b>Settings → About → Privacy → Ad privacy settings</b>. You can reset or delete your advertising ID in your phone's <b>Settings → Privacy → Ads</b>.</p>
     <p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> · Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
     <h3>5. Data stored on your phone</h3>
-    <p>Downloaded earthquake records, AI models, the forecast scorecard, your settings and, if chosen, your last known location are stored only on your phone. You can delete them at any time via <b>Settings → Data → Delete all data</b> or by uninstalling the app.</p>
+    <p>Downloaded earthquake records, AI models, the forecast scorecard, your settings and, if chosen, your last known location are stored only on your phone. You can delete them at any time via <b>Settings → Data → Delete all data</b> or by uninstalling the app. App data are not included in the phone's cloud backup.</p>
 
     <h3>6. Notifications</h3>
     <p>To deliver earthquake alerts quickly, the app uses <b>Google Firebase Cloud Messaging</b>. Firebase assigns a random identifier to the app installation on your phone. With it the app subscribes to topics that match your settings: your chosen country, your alert threshold and, if you set a location and turned on nearby alerts, the roughly 200 km squares around you. Google processes this to deliver alerts; your name, phone number and exact location are not sent.</p>
-    <p>Turning off <b>Settings → Check in the background</b> removes all subscriptions; turning off only <b>Nearby earthquakes</b> removes the area information. Uninstalling the app invalidates the identifier. As a backup, the app also checks for earthquakes on the phone at intervals. How Firebase processes data: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+    <p>Turning off <b>Settings → Check in the background</b> removes all subscriptions; turning off only <b>Nearby earthquakes</b> removes the area information. No identifier is created and no ads are shown before you accept the terms of use. Uninstalling the app invalidates the identifier. As a backup, the app also checks for earthquakes on the phone at intervals. How Firebase processes data: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 
     <h3>7. Children's privacy</h3>
     <p>The app is not directed at users under 18.</p>
